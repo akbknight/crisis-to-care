@@ -9,9 +9,8 @@ The "Campus Navigator" is only as good as the information it provides. If you kn
 - Open an issue with the title `[Resource]: Resource Name - University Name`.
 - Provide a brief description and a link to the resource's website.
 
-### 2. Share Your Story
-We want the "Community" section to feel alive and authentic. If you're a first-gen student and want to share an anonymous tip, a success story, or a struggle you've overcome:
-- We're working on a formal submission form, but for now, you can suggest story ideas via issues or pull requests.
+### 2. Example stories
+The stories on the page are made up and say so. Please don't send real ones, not even anonymous ones. An issue on GitHub is public.
 
 ### 3. Improve the Code
 If you're a student developer:

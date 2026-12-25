@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronRight, ArrowLeft, Copy, CheckCircle2, ExternalLink, MapPin, Info, Send, Heart } from 'lucide-react';
-import { NAVIGATOR_PATHWAYS } from '../data/mockData';
+import { ChevronRight, ArrowLeft, Copy, CheckCircle2, ExternalLink, Info, Send, Heart } from 'lucide-react';
+import { NAVIGATOR_PATHWAYS } from '../data/pathways';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../contexts/LanguageContext';
 
@@ -22,7 +22,7 @@ export default function Navigator() {
     setTimeout(() => setCopiedIndex(null), 2000);
   };
 
-  const pathway = selectedPathway ? NAVIGATOR_PATHWAYS[selectedPathway as keyof typeof NAVIGATOR_PATHWAYS] : null;
+  const pathway = selectedPathway ? NAVIGATOR_PATHWAYS[selectedPathway] : null;
 
   return (
     <div className="max-w-3xl mx-auto space-y-8 pb-12">
@@ -62,12 +62,12 @@ export default function Navigator() {
                 </button>
               ))}
               <button
-                onClick={() => handleSelect('identity')}
+                onClick={() => handleSelect('care')}
                 className="flex items-center justify-between p-8 bg-earth-sage/5 rounded-[2rem] shadow-sm border border-earth-sage/20 hover:border-earth-sage hover:shadow-xl transition-all text-left group"
               >
                 <div className="space-y-1">
                   <span className="font-serif text-2xl text-earth-sage">Unsure/Overwhelmed by everything</span>
-                  <p className="text-sm text-earth-sage/70 font-medium">It's okay not to have a specific category. Let's start with community.</p>
+                  <p className="text-sm text-earth-sage/70 font-medium">You don't have to know what it is. Start with someone to talk to.</p>
                 </div>
                 <div className="w-12 h-12 bg-earth-sage/10 rounded-full flex items-center justify-center group-hover:bg-earth-sage group-hover:text-white transition-all text-earth-sage">
                   <ChevronRight className="w-6 h-6" />
@@ -111,12 +111,6 @@ export default function Navigator() {
                 >
                   <div className="flex justify-between items-start gap-4">
                     <h4 className="text-2xl font-serif font-bold text-earth-sage">{resource.name}</h4>
-                    {resource.location && (
-                      <div className="flex items-center gap-1.5 px-3 py-1 bg-earth-cream text-earth-sand rounded-full text-[10px] font-bold uppercase tracking-wider border border-earth-sand/10">
-                        <MapPin className="w-3 h-3" />
-                        {resource.location}
-                      </div>
-                    )}
                   </div>
 
                   <div className="grid gap-6 md:grid-cols-2">

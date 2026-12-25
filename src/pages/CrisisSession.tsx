@@ -62,12 +62,21 @@ export default function CrisisSession() {
                     <span className="text-sm text-white/70">Suicide & Crisis Lifeline</span>
                   </div>
                 </a>
-                <a href="sms:741741?body=HELLO" className="flex items-center gap-4 p-6 bg-white/10 rounded-3xl border border-white/20 hover:bg-white/20 transition-all group">
+                <a href="sms:741741?body=HOME" className="flex items-center gap-4 p-6 bg-white/10 rounded-3xl border border-white/20 hover:bg-white/20 transition-all group">
                   <div className="w-12 h-12 bg-white text-earth-terracotta rounded-full flex items-center justify-center flex-shrink-0">
                     <MessageSquare className="w-6 h-6" />
                   </div>
                   <div className="text-left">
                     <span className="block font-bold text-lg">{t.crisis.textLine}</span>
+                  </div>
+                </a>
+                <a href="tel:+12028857979" className="md:col-span-2 flex items-center gap-4 p-6 bg-white/10 rounded-3xl border border-white/20 hover:bg-white/20 transition-all group">
+                  <div className="w-12 h-12 bg-white text-earth-terracotta rounded-full flex items-center justify-center flex-shrink-0">
+                    <Phone className="w-6 h-6" />
+                  </div>
+                  <div className="text-left">
+                    <span className="block font-bold text-lg">AU ProtoCall, 202-885-7979</span>
+                    <span className="text-sm text-white/70">For American University students</span>
                   </div>
                 </a>
               </div>
@@ -79,8 +88,8 @@ export default function CrisisSession() {
                 {t.crisis.continue}
               </button>
 
-              <p className="text-center text-sm text-white/50 italic">
-                This is a peer-support tool, not a replacement for professional clinical care.
+              <p className="text-center text-sm text-white/80">
+                This page is a breathing and grounding exercise. Nobody is watching it and it does not replace care.
               </p>
             </div>
           </motion.div>

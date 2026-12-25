@@ -50,15 +50,15 @@ export default function Home() {
 
       <section className="grid gap-6 md:grid-cols-1 max-w-xl mx-auto">
         <motion.div variants={itemVariants}>
-          <Link to="/community" className="group flex items-center p-6 bg-white rounded-[2rem] shadow-sm border border-earth-sand/20 hover:border-earth-sage hover:shadow-xl hover:shadow-earth-sage/5 transition-all duration-300">
-            <div className="w-16 h-16 bg-earth-sage/10 text-earth-sage rounded-2xl flex items-center justify-center mr-6 group-hover:scale-110 transition-transform duration-300">
-              <Users className="w-8 h-8" />
+          <Link to="/crisis" className="group flex items-center p-6 bg-earth-terracotta/5 rounded-[2rem] shadow-sm border border-earth-terracotta/20 hover:border-earth-terracotta hover:shadow-xl hover:shadow-earth-terracotta/5 transition-all duration-300">
+            <div className="w-16 h-16 bg-earth-terracotta/10 text-earth-terracotta rounded-2xl flex items-center justify-center mr-6 group-hover:scale-110 transition-transform duration-300">
+              <Phone className="w-8 h-8" />
             </div>
             <div className="flex-1">
-              <h2 className="font-serif text-2xl text-earth-charcoal mb-1">{t.home.ctaTalk}</h2>
-              <p className="text-sm text-earth-charcoal/50">{t.nav.community}</p>
+              <h2 className="font-serif text-2xl text-earth-terracotta mb-1">{t.home.ctaCrisis}</h2>
+              <p className="text-sm text-earth-terracotta/70">{t.nav.crisis}</p>
             </div>
-            <ArrowRight className="w-6 h-6 text-earth-sand group-hover:text-earth-sage group-hover:translate-x-1 transition-all" />
+            <ArrowRight className="w-6 h-6 text-earth-terracotta group-hover:translate-x-1 transition-all" />
           </Link>
         </motion.div>
 
@@ -76,15 +76,15 @@ export default function Home() {
         </motion.div>
 
         <motion.div variants={itemVariants}>
-          <Link to="/crisis" className="group flex items-center p-6 bg-earth-terracotta/5 rounded-[2rem] shadow-sm border border-earth-terracotta/20 hover:border-earth-terracotta hover:shadow-xl hover:shadow-earth-terracotta/5 transition-all duration-300">
-            <div className="w-16 h-16 bg-earth-terracotta/10 text-earth-terracotta rounded-2xl flex items-center justify-center mr-6 group-hover:scale-110 transition-transform duration-300">
-              <Phone className="w-8 h-8" />
+          <Link to="/community" className="group flex items-center p-6 bg-white rounded-[2rem] shadow-sm border border-earth-sand/20 hover:border-earth-sage hover:shadow-xl hover:shadow-earth-sage/5 transition-all duration-300">
+            <div className="w-16 h-16 bg-earth-sage/10 text-earth-sage rounded-2xl flex items-center justify-center mr-6 group-hover:scale-110 transition-transform duration-300">
+              <Users className="w-8 h-8" />
             </div>
             <div className="flex-1">
-              <h2 className="font-serif text-2xl text-earth-terracotta mb-1">{t.home.ctaCrisis}</h2>
-              <p className="text-sm text-earth-terracotta/70">{t.nav.crisis}</p>
+              <h2 className="font-serif text-2xl text-earth-charcoal mb-1">{t.home.ctaTalk}</h2>
+              <p className="text-sm text-earth-charcoal/50">{t.nav.community}</p>
             </div>
-            <ArrowRight className="w-6 h-6 text-earth-terracotta group-hover:translate-x-1 transition-all" />
+            <ArrowRight className="w-6 h-6 text-earth-sand group-hover:text-earth-sage group-hover:translate-x-1 transition-all" />
           </Link>
         </motion.div>
       </section>
